@@ -423,3 +423,161 @@ Sources: [5 October](https://www.virtualjamestown.org/indentures/search_indentur
 1. Retrieve original 04220 entry and full 1679 Virginia deposition; establish Pearson's identity, purchaser and voyage using 1661 records and paired cohort. Compare earliest Francis references and Quaker associates. This is now a higher-priority English migration lead than the later Isabella ship name.
 2. Obtain Surry Book 7 p. 111 and guardianship/distribution/land records, Joseph Book 9 p. 636 and Brunswick John 1772 settlement. The online Davis abstract still names only Mary; the 1915 biography's Joseph/Thomas assertion does not prove parentage. Searches returned derivative trees but no independent child list. Do not treat the 1661 immigrant as the user's ancestor until all intervening biological relationships are demonstrated.
 3. Search Francis's English origin only after extracting all available entry details, reconstructing Pearson's recruiting network, and testing identity. No English parish or parents established. No GEDCOM changes.
+
+## Resolution attempt: was Joseph Wren Sr.'s son John the Brunswick John d. 1772? (2026-12-05, fifth pass)
+
+### Result: no relationship resolved in this pass
+
+| Proposition | Status | Basis |
+| --- | --- | --- |
+| Randolph's father is the John Wrenn whose will was proved 23 Mar 1772 | Strongly supported (Napoli 2014; her PDF is CAPTCHA-gated and was not read) | Will abstract below is consistent with Napoli's family reconstruction. |
+| That John is the son John named in Joseph Wren Sr.'s will (Surry Bk 9 p. 636) | **Unresolved**, circumstantially suggestive | Association cluster only; no document found that names both Joseph and the Brunswick John. |
+| Joseph Sr. is a son of Richard Wrenn (will 1717) | **Unresolved** | Only the 1915 biography asserts it; Davis abstract names no children. |
+| Richard's wife Mary was a sister of John Ogburne | Supported (secondary) | Hancock research says John Ogburne's sister Mary married Richard Wren (d. 1717); consistent with the 1717 will naming "brother John Ogburne" as a brother-in-law. Original not inspected. |
+| Francis 1661 (Bristol) = Francis of 1679 Isle of Wight | Unresolved | Not touched this pass. |
+
+### Evidence retrieved
+
+- **John's will, Brunswick WB 4 p. 106** (8 Mar 1772, proved 23 Mar 1772), [abstract text read in full](https://www.bmgen.com/document/pdf/Will_VA_Brunswick_Vol_2_Books_4-5_1761-1780.pdf): wife Mary; "4 children by my first wife" share the woman Patt when son Robert reaches 21; Robert gets a gun; rest sold for debts. Executors Burrel Grigg (refused) and Frederick Whittington (qualified, security John Whittington). Witnesses Howell Whittington, Thomas (x) Wrenn, Charles (x) Davis. Grigg and Whittington are sons-in-law of Ann Carrell per Napoli, so the executors fit the Carrell family. The will names no parent, brother or land. **Thomas (x) Wrenn** as witness is the strongest kinship hint: Joseph Sr.'s son Thomas (d. 1775, Surry/Sussex) is the obvious candidate, but a younger Thomas (his son) cannot be excluded.
+- The WB 4 p. 226 settlement is not in the bmgen abstract set. Original still required.
+- **Thomas Wren's will (1775)**, via [Hancock research](https://geesnmore.wordpress.com/charles-gee-iii/hancock/) (secondary): Thomas, son of Joseph Sr., names sons Richard, John and Thomas. Hancock reports a 1768 Surry deed Thomas→John and a 1792 deed to "John Wren of Surry" (68 acres). **A John Wren alive in Surry in 1792 cannot be the Brunswick testator who died by 1772.** These records therefore belong to Thomas's son John, and are excluded as evidence for the 1772 John. This eliminates the first competing John and clears the 1768/1792 land trail as a false lead.
+- **Brunswick association cluster**, from [DB 1–5](https://www.usgenwebsites.org/vagenweb/brunswick/deeds/db1-5.html), [DB 7](https://www.usgenwebsites.org/vagenweb/brunswick/deeds/db7.html) and earlier passes: James Renn of Surry (Joseph's executor) buys 600 acres at Totero Creek 19 Oct 1752 with Thomas Renn as witness; James sells 400 acres 1758 with John Renn witness (DB 6 p. 269); Thomas Renn (x) witnesses a Nottoway River deed in 1761; John and Ann Wrenn are Carrell executors in 1761. The Brunswick John is thus part of the same Wrenn cluster as Joseph's sons James and Thomas. Same surname in one neighborhood is not proof of sibship.
+- The 1749/1751 "Joseph Wrean/Wrenn" Fort Christanna tract (DB 3 p. 552; DB 5) is a living Joseph after Sr.'s will date (23 Dec 1749, probate 10 May 1750 per biography) and is a younger Joseph.
+
+### Competing identities for Joseph's son John
+1. Brunswick John d. 1772: the target.
+2. John, son of Thomas (living 1768 to 1792, Surry/Sussex): different man, now excluded from the 1772 records.
+3. John Wrenn d. by 1736, husband of Prudence Davis, Isle of Wight (earlier pass): died too early, and his heirs are Thomas and others. Excluded as the 1772 testator.
+4. John Renn, witness 1758: may be the target or Thomas's son. Not resolved.
+
+### Retrieval attempts this pass
+| Source | Method | Outcome |
+| --- | --- | --- |
+| Napoli PDF (genlit.org getdoc.php id=228) | Direct request | CAPTCHA "Download Check". Not bypassed. |
+| Davis, *Wills and Administrations of Surry 1671–1750* (seekingmyroots.com members file) | Direct request | Members-only; nothing retrieved. |
+| Brunswick DB 1 p. 82 (1733 gift to Francis) | VAGenWeb DB 1–5 abstracts | Not abstracted there. |
+| *Southside Virginia* (archive.org) full text | Text search | Only a 1760 Thomas Wrenn marriage to Elizabeth Andrews (p. 247); nothing on Joseph or John. |
+| Web searches for Richard's five children and for Joseph→John proof | Search | Nothing beyond the 1915 biography and the existing abstracts. |
+
+### Continuation point (do not repeat the above)
+1. **Needs a person or login:** FamilySearch images (Surry Deeds & Wills Bk 7 p. 111, Bk 9 p. 636; Brunswick WB 4 pp. 106, 226; Orphans Bk 1 pp. 463–466, DB 1 p. 82; DB 11 pt 2 p. 498) via the [Surry catalog](https://www.familysearch.org/search/catalog/366316), or LVA microfilm. Napoli's PDF can be fetched by hand by solving the CAPTCHA; the specific question for it is what evidence she gives for John being Joseph's son (her refs 53–56).
+2. **Test to run on the images:** Joseph's 1749 will and James's executor accounts for any receipt signed by John (or a Brunswick John's heirs) for his shilling. The test is whether the payee is described as living in Brunswick.
+3. **Tests for Richard's children:** Surry Bk 7 p. 254 (Ogburne), Bk 7 p. 111 and later orders (guardianship or division naming Joseph or Thomas).
+4. Do not return to the 1768 and 1792 John Wren deeds as evidence for the 1772 John.
+
+No GEDCOM edits; original exports preserved.
+
+## Napoli 2014 read in full: correction to earlier status (2026-12-05, sixth pass)
+
+The full article (AGR 10(1), PDF obtained by the repository owner after the journal's CAPTCHA; not committed) changes how the Joseph → John link must be described.
+
+**Randolph → John Wrenn (d. 1772): supported by direct records.** Randal's orphan account ("Randal Wrenn, Orphan of John Wrenn, deceased", Brunswick Orphans Bk 1 pp. 463–466, FHL 30678, fig. 2, ref. 24) plus the Sussex deed-witness exchanges among Randolph, Robert, Sally and John Wren, 1793–1803 (refs 3–10). Ann Carrell as the mother is inferred (four Carrell sons-in-law = executors, guardians and witnesses on John's will; refs 17–23).
+
+**John → Joseph Sr.: Napoli does not establish it.** Her section heading is "Joseph Wren, *possible* father of John Wrenn", and she writes: "No evidence has been produced to link Joseph, Jr. to John Wrenn. Yet, these four Wren men may be sons of Joseph Wren, Sr." The repository's earlier wording that Napoli "established" the Joseph link was wrong. Her entire basis for John, Thomas, Francis and Joseph being brothers is:
+1. Joseph of Prince George gave land to his son Francis of Brunswick, 1733 (Brunswick DB 1 p. 82).
+2. **Francis Wrenn "appears on John Wrenn's account settlement"** (Brunswick WB 4 p. 226; capacity not stated).
+3. Francis married, second, Ann Carrell Jr., a stepdaughter of John (DB 11 pt 2 p. 498, 1774 sale, names husbands).
+4. Thomas Wrenn witnessed John's will.
+5. Joseph Sr.'s 1749 will names sons Thomas, Joseph, John and Francis (Hart, p. 45).
+
+**Assessment:** Joseph Sr. → John is *unresolved, plausible*. Items 2–4 show Francis and Thomas were close to John's household, which favours brothers, but a Francis who received land in 1733 (adult by about 1712) marrying a woman born c. 1746 leaves open that the husband of Ann Jr. is a younger Francis (e.g. Francis Jr.), and the Thomas witness may be a younger Thomas. Neither identity is tested. The Joseph → John test therefore reduces to two identity problems:
+- **Is the Francis of the 1733 gift the Francis of the 1774 sale and 1787 Greensville will?** (Napoli says Francis's first wife was Margaret; check the 1787 will for children from a first marriage and for any naming of John or his children.)
+- **What was Francis's role in John's WB 4 p. 226 settlement** (creditor, purchaser at the estate sale, surety, or appraiser)? A purchaser or creditor is weak. A role such as receiving a legacy share or paying a family debt would be stronger.
+
+Napoli's own notes also flag: nothing links Joseph Jr. to Randolph's rumoured parents; Joseph Sr.'s relationship with William Whittington (the 1747 sale) "has not been researched". Her Hart citation for Joseph's will (ref 54) is secondary, so the original Surry Bk 9 p. 636 remains the target.
+
+**Priority for images (FamilySearch):** Brunswick WB 4 p. 226 (settlement), DB 1 p. 82 (1733 gift), DB 11 pt 2 p. 498 (1774 Carrell daughters' sale), Greensville WB 1 p. 112 (Francis, 1787), then Surry Bk 9 p. 636.
+
+## Original images inspected via FamilySearch (2026-12-05, seventh pass)
+
+Images were viewed in a logged-in FamilySearch session driven by browser automation; no images are stored in the repository. Image numbers are those shown in the viewer for the image group.
+
+| Record | Image group / image | What the original shows |
+| --- | --- | --- |
+| **Brunswick WB 4 pt 1, pp. 106–107**, John Wrenn's will, 8 Mar 1772, proved 23 Mar 1772 | DGS 007644011 (FHL 30634), item 1, image 63 of 146; ark 3:1:3QSQ-G9PH-S8HR | Will opens "In the Name of God Amen I John Wrenn of the County of Brunswick". Matches the published abstract (4 children by first wife, slave Patt, son Robert, executors Grigg and Frederick Whittington; witnesses Howell Whittington, Thomas (his mark) Wrenn, Charles Davis (his mark)). The testator signs "John Wrenn" with a mark ("his mark"). Also confirmed that the court return follows, "Returned into Brunswick County Court the 23d day of March 1772". |
+| **Brunswick WB 4 pt 1, p. 226**, "Account Current of the Estate of John Wren(n)", 1772 | same group, image 123 of 146 | The debit side lists payments to, among others, William Walker, a James Amos (reading uncertain), John Wilkerson, **"To paid Francis Wrenn"**, John Lawrence (bond), **"To paid Joel Wrenn"**, William Colony, Richard Cornal (reading uncertain), the clerk of Brunswick, and Mr. Thomas Denton. Francis therefore appears as a **paid creditor** of John's estate, not as an heir, guardian or kinsman by description. Amounts are on the page margin and were not legible at the available resolution. A **Joel Wrenn**, not previously in this research, is also paid and needs identification. |
+| **Brunswick DB 11, 25 Sep 1774**, sale by the Carrell daughters, Napoli ref. 21 | DGS 007893744, item 2 (Deed Book 11, 1773–1775), image 571 of 588 | "Between Burwell Grigg & Mary his Wife and **Francis Ren and Anne his Wife** and Howell Whittington and Rebecca his Wife and Frederick Whittington and Elizabeth his Wife of the parish of St. Andrew … of the one part and John Robbs [reading of surname uncertain] … for … forty nine pounds". Confirms the four sons-in-law and that Francis's wife is "Anne". The deed does not say who Francis's father was. |
+
+**Restricted images (FamilySearch "Unable to Display Image Group"):** Brunswick Deed Book 1 (incl. the 1733 gift, DB 1 p. 82) is on DGS 007644009 (FHL 30632 item 3); Greensville Will Book 1 (1787) is on DGS 007645042 (FHL 31692). Neither can be viewed online. Request through a FamilySearch center or Library of Virginia / the Clerks of Brunswick and Greensville.
+
+### Francis's will (1787), transcription read in full
+[VAGenWeb transcription](https://www.usgenwebsites.org/vagenweb/brunswick/court/abstracts/W%20Surnames.html): wife Anny Wrenn has life estate, daughter Lurania Wrenn takes the remainder; executors Anny and Matthew Davis; witnesses Ingram Blanks, Burril Grigg and another. **No other child, no brother, no John.** The 1784 deed to Francis for 134 acres on Hicks's Branch (Greensville DB 1 p. 91) was from Frederick Grigg and wife Martha.
+
+### Effect on the Joseph → John question
+1. The "Francis on John's account settlement" support is real but weak. Francis is **paid** by the estate. A creditor relationship is consistent with brothers and with unrelated neighbours.
+2. **Identity test for Francis, not passed.** A Francis already receiving land from his father in 1733 (and listed as a tithable in 1734) was born in the 1710s or earlier, so he would be about 75 at death in 1787. His wife Ann Carrell Jr. was born about 1746, and their daughter Lurania married in 1790. A younger Francis (e.g. Francis Jr., a son or grandson of Joseph) is at least as likely to be the husband of Ann Jr. Napoli's "married second" is an inference, not a documented fact. Until the 1733 Francis and the 1774/1787 Francis are tied by a record, they must be kept as two possible people.
+3. **Status unchanged: Joseph Sr. → John is unresolved.** The three original-image checks (will, settlement, 1774 sale) add exactly one new fact for the hypothesis: Francis is a payee, and it opens one new lead: **Joel Wrenn**.
+
+### Next tests
+- Identify **Joel Wrenn** (Brunswick/Sussex 1760s–1770s: deeds, tithables, Napoli's Sussex records). Joseph's will names no Joel, so he is either a grandson/nephew or a different Wrenn family and could be the link or a counter-indication.
+- Read the amounts and the full list on p. 226 at higher resolution. Download the image (FamilySearch download button) for transcription.
+- Find the Greensville marriage bond for Lurania Wrenn and John Vines (1790; Vogt & Kethley), which may state parental consent and age.
+- Brunswick/Surry tithable lists 1750–1772 to separate Francis (senior) from a younger Francis.
+- Request Brunswick Deed Book 1 p. 82 and Greensville Will Book 1 p. 112 images from a FamilySearch center.
+
+## Surry originals read: Joseph Sr.'s will and Richard's will (2026-12-05, eighth pass)
+
+Viewed in FamilySearch (logged-in session); image numbers are the viewer's. Transcriptions are mine from the images; uncertain readings are marked.
+
+### Joseph Wren Sr.'s will: original, Surry Deeds, Wills Etc. 1738–1754, p. 636
+DGS 007676310 (FHL 34104), image 368 of 502 (pp. 636/637); the volume's own index (image 27) lists "Wren Joseph Senr … 636".
+- Opens "In the Name of God Amen the Twenty third Day of December Anno Domini 1749 I Joseph Wren Senior of Surry County …".
+- "Imprimis I give & bequeath unto my son **Thomas Wren** fifty acres of land lying upon **Robins Branch** to him & his heirs for ever." Then one shilling each to sons **Joseph, William, George, John, Francis**; one shilling to daughter Susanna Heath; to daughter Elizabeth Rawser a bed and furniture, and a small trunk to Susanna Rawser her daughter; one shilling to daughter Mary Daniel.
+- "I give and bequeath unto my son **James Wren my Executor** one Horse & all my chattels & household stuff **and what negroes he now possesses** to him & his heirs for ever", and revokes all former wills. Signed Joseph (I) Wren, his mark. Witnesses Samuel Peete, Lazarus Drake, John (H) Hinds, his mark.
+- Probate: "At a Court held for Surry County the 1?th Day May 1750" (the digit is not clear on the image; the biography gives 10 May). James Wren presented it.
+- **Reading:** only Thomas gets land and only James gets chattels. The five other sons get a bare shilling each, the standard formula for children already provided for. That fits a **lifetime gift to John** (as Joseph's 1733 deed of gift to Francis shows was his practice), so the search for John's provision belongs in Prince George, Surry and Brunswick deeds and gifts before 1749. It also confirms there is no devise to John. The will gives no residence for any son. The abstract's "John" is real but unplaced.
+- The volume's index shows **no other Wren entry** (no inventory or account for Joseph Sr. in this volume). James's accounts and any receipts must be sought in Surry Wills Bk 10 (1754–1768, DGS 007645826, 769 images; index at images 13–15, which mixes Warren and Wren spellings and was not fully read).
+
+### Richard Wrenn's will: original, Surry Deeds, Wills Etc. 1715–1730, Bk 7 p. 111
+DGS 007645823 (FHL 34102), image 137 of 1,075 (one page per image).
+- "In the Name of God Amen the Sixteenth of April one thousand seven hundred and seventeen I **Richard Wrenn of Lawnes Creek parish** in Surry County being very sick and weak …". His bay horse "that is [at] Hog Island" with bridle and saddle to "my Dear and well beloved Wife"; "Item I give to my Daughter **Mary** seven shillings and six pence"; after debts the residue "to be Equally divided between my wife & five children"; "my Dear and well beloved wife and my **Brother John Ogburn**" full and sole executors. Witnesses Robert (R) Inman, Edward (+) Tanner, William (W) Tanner. Signed Richard (R) Wrenn, his mark.
+- Probate "Court held at Southwark for the County of Surry March ye 19th 1717 [1717/18]": presented by **Mary Wrenn**, proved by the oaths of Robert Inman and Edward Tanner.
+- **The will does not name any of the five children except Mary, and does not name Joseph or Thomas.** The 1915 biography's "two of whom were Joseph and Thomas" is not in the will.
+- **Chronology tension for Richard → Joseph:** Joseph Sr. had a son Francis who received land in 1733 and is on a road-labour list in 1734, so Francis was born about 1718 or earlier and Joseph by about 1695. A Joseph that old would be a full adult in 1717, yet the will gives named bequests only to Mary and lumps the rest as "five children" sharing equally with the widow. That pattern fits a household of young children. It does not exclude Joseph (an older child could be among the five), but it is a negative indicator. Status: **Richard → Joseph unresolved, leaning against**, until an estate division, guardianship or a deed names Joseph or Thomas as Richard's son.
+- The wife's surname Ogburne follows from "Brother John Ogburn" if "brother" means brother-in-law, and Hancock says so independently. It is not stated in the will.
+
+### Ogburne estate (Surry Bk 7 p. 254), image 280
+Inventory and appraisement of "the Estate of John Ogburn", presented by **Elizabeth Ogburn, Administratrix**, court held at Southwark **17 Feb 1718/19**; account examined 2 Mar 1718/19. **Hancock's date of 1710 is wrong.** John Ogburne was alive as executor in March 1717/18 and dead by February 1718/19. Mary Wrenn would then have been sole executrix of Richard. The next step is Surry court orders 1718–1725 for any division of Richard's estate among the five children.
+
+### Brunswick WB 4 p. 226, higher resolution (image 123)
+Account of John Wrenn's estate, 1772: **"To paid Francis Wrenn £4 18s 10½d"**; "To paid Joel Wrenn" (amount illegible, about £2); "To paid Rebecah Carrell" (the stepdaughter); also William Walker, James Amos(?), John Wilkerson, John Lawrence's bond, William Colony, the Clerk of Brunswick and others. Francis is a creditor of £4 18s 10½d. Nothing on the page shows kinship.
+
+### Other findings
+- *Colonial Families of Surry and Isle of Wight Counties, Virginia*, vol. 2 (Carrell chapter, printed pp. 158–160, FamilySearch Books) says "Nor do we know the names of John Wrenn's children by Ann (–) Carrell" and does not give John's origin.
+- The Brunswick deed books are full-text searchable on FamilySearch, which can be used to list every Renn/Wrenn match by volume; a full census of Brunswick Deed Books 3 to 11 has not been done.
+
+### Updated status of the proof chain
+| Link | Status |
+| --- | --- |
+| Randolph → John d. 1772 | Strongly supported (orphan account; Napoli) |
+| John d. 1772 → Joseph Sr. | **Unresolved.** The original will confirms a son John exists and implies earlier provision; nothing places him in Brunswick. |
+| Joseph Sr. → Richard d. 1717/18 | **Unresolved, leaning against.** |
+| Francis 1733 = Francis (m. Ann Carrell Jr.) | Unresolved (age test fails to settle it) |
+
+### Next (not yet done)
+1. Brunswick deed census: full-text each Deed Book 2–11 and Will Books 2–5 for Renn/Wrenn and list every transaction with a John; focus on John before 1757 (the first record found is 1758) and on land adjoining Joseph's Hicks Branch tract.
+2. Surry Wills Bk 10–11 index and text for James Wren's accounts, Thomas Wren (will 1775) and "Joseph Wren" administration; Surry Deeds Bk 8 (1730–1738, DGS 007645824) for lifetime gifts and the 1733-era conveyances.
+3. Prince George County deeds 1715–1735 (Joseph Renn of Prince George) for gifts to sons.
+4. Surry orders 1718–1725 for Richard's children and the division of his estate.
+
+## Prince George 1715 deed, search method, and negative results (2026-12-05, ninth pass)
+
+### New primary record: a "Jos[h]: Renn" of Prince George, planter, in 1715
+Prince George Deeds, Etc. 1713–1728, p. 62 (image 118 of 399, item 2, DGS 007645711). Margin: "Woodlief release of Land to Renn".
+- "This Indenture made the fourteenth day of June in the year of our Lord God 1715 [the machine transcript misreads this as 1718] Between Elizabeth Woodleife of the County of Prince George Widow of the one part and **Jos[h]: Renn** of the same County Planter of the other part …" Release for five shillings of 200 acres "on the south side of Blackwater Swamp … as is mentioned in a Deed for the same made by **John Butler and Mary his Wife to the said Renn**, upon the records of Prince George County Court". Witnesses Tho: Mallory and Robert Paythress (readings approximate). Court "on Tuesday the fourteenth Day of June Anno Dom 1715". Only 1715 puts 14 June on a Tuesday (Julian calendar; I computed 1716 = Thursday and 1718 = Saturday), which supports 1715.
+- **Reading of the given name:** an abbreviation "Jos:" / "Josh:". It is not written "John" (compare "John Butler" in the same hand two lines below). It is almost certainly Joseph, though Joshua cannot be excluded from the image alone. This is plausibly the "Joseph Renn of Prince George" who patented 335 acres in 1730 (Land Patent Bk 14 p. 119), but identity is not proved: confirm by finding the John Butler → Renn deed and tracing the Blackwater Swamp tract.
+- **Why it matters:** (1) Joseph, if this is he, was an adult landholder in Prince George by 1715, two years before Richard Wrenn's 1717 will, so he was born by about 1694. (2) His land came from a purchase from John and Mary Butler, not from Richard. (3) Richard lived in Lawnes Creek parish, Surry. This is a negative indicator for "Joseph, son of Richard", on top of the chronology problem noted earlier, but not a disproof: an adult son in another county would be omitted from a will that deals with the wife and young children.
+- **Follow-up:** find the John & Mary Butler → Renn deed in Prince George Deeds 1713–1728 (earlier than June 1715), and the Mary "Butler" connection (could be a Wrenn or Ogburne in-law).
+
+### Other findings this pass
+- **Thomas Renn's patent, 1755:** Land Patents Book 31 pp. 630–631 (image 632), patent dated 10 Sept 1755: Thomas Renn, 64 acres in **Sussex County** on the north side of the Nottoway River, bounded by John Wasdon, John Cargill decd and John Edmunds. John Wasdon also witnessed James Renn's 1752 deed. This places Joseph's son Thomas (will 1775 Surry/Sussex) on the Nottoway near James, not in Brunswick.
+- **Brunswick Order Book 5 (1753–56), 1754:** a deed from William Renn to William Renn Jr. is acknowledged (image 197). So there are two Williams in Brunswick in 1754. No John appeared on the page I read.
+- **John Renn in colonial Virginia full-text (place Virginia, 1700s):** documents that contain a "John Renn" hit include Brunswick Order Books 5, 9, 10 and 1749–50; Surry Court Orders 1744–49; Sussex Will Books A (1754–64) and B (1764–71), Sussex Guardianship Accounts 1754–87 and Sussex Order Books 1761–76; Brunswick Deed Books 3, 5, 6, 8, 9; Prince George Deeds 1713–28; Isle of Wight Deeds 1747–52; Land Patents Book 31. **These are leads, not read.** The single sentence that matters is the earliest: the first Brunswick/Surry/Prince George John Renn before 1758.
+
+### Retrieval method learned (reproducible, within FamilySearch's normal UI)
+FamilySearch Full-Text search takes URL filters: `https://www.familysearch.org/en/search/full-text/results?q.text=<words>&c.recordPlace2=on&f.recordPlace1=10%2CVirginia&c.recordPlace1=on&f.recordPlace0=10&c.recordYear1=on&f.recordYear0=1700&count=50`. The query is AND of words (a quoted phrase or a long query returns 0 results). The result card lists the matched images' snippets, and opening a document jumps to the first matching image, where "Transcript → Show Keywords" shows the machine-read text next to the image. Machine transcription misreads years and names, so every reading above was checked against the image. I deliberately did not call FamilySearch's internal image or transcript endpoints in bulk.
+
+### Not done
+- Surry Wills Bk 10/11 index for James Wren's accounts and Thomas Wren's 1775 will, and Surry Orders 1744–49 (John Renn match), were not read.
+- Brunswick Deed Books 2–11 and Order Books were not exhaustively searched for John Renn before 1758. A name-by-name read of each matched image is still needed.
+- Sussex Will Books A/B and Guardianship Accounts 1754–87 (John Renn matches) are likely to be Randal's orphan-account sources and also to show the Sussex Wrenn cluster.
