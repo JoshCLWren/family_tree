@@ -466,3 +466,24 @@ Sources: [5 October](https://www.virtualjamestown.org/indentures/search_indentur
 4. Do not return to the 1768 and 1792 John Wren deeds as evidence for the 1772 John.
 
 No GEDCOM edits; original exports preserved.
+
+## Napoli 2014 read in full: correction to earlier status (2026-12-05, sixth pass)
+
+The full article (AGR 10(1), PDF obtained by the repository owner after the journal's CAPTCHA; not committed) changes how the Joseph → John link must be described.
+
+**Randolph → John Wrenn (d. 1772): supported by direct records.** Randal's orphan account ("Randal Wrenn, Orphan of John Wrenn, deceased", Brunswick Orphans Bk 1 pp. 463–466, FHL 30678, fig. 2, ref. 24) plus the Sussex deed-witness exchanges among Randolph, Robert, Sally and John Wren, 1793–1803 (refs 3–10). Ann Carrell as the mother is inferred (four Carrell sons-in-law = executors, guardians and witnesses on John's will; refs 17–23).
+
+**John → Joseph Sr.: Napoli does not establish it.** Her section heading is "Joseph Wren, *possible* father of John Wrenn", and she writes: "No evidence has been produced to link Joseph, Jr. to John Wrenn. Yet, these four Wren men may be sons of Joseph Wren, Sr." The repository's earlier wording that Napoli "established" the Joseph link was wrong. Her entire basis for John, Thomas, Francis and Joseph being brothers is:
+1. Joseph of Prince George gave land to his son Francis of Brunswick, 1733 (Brunswick DB 1 p. 82).
+2. **Francis Wrenn "appears on John Wrenn's account settlement"** (Brunswick WB 4 p. 226; capacity not stated).
+3. Francis married, second, Ann Carrell Jr., a stepdaughter of John (DB 11 pt 2 p. 498, 1774 sale, names husbands).
+4. Thomas Wrenn witnessed John's will.
+5. Joseph Sr.'s 1749 will names sons Thomas, Joseph, John and Francis (Hart, p. 45).
+
+**Assessment:** Joseph Sr. → John is *unresolved, plausible*. Items 2–4 show Francis and Thomas were close to John's household, which favours brothers, but a Francis who received land in 1733 (adult by about 1712) marrying a woman born c. 1746 leaves open that the husband of Ann Jr. is a younger Francis (e.g. Francis Jr.), and the Thomas witness may be a younger Thomas. Neither identity is tested. The Joseph → John test therefore reduces to two identity problems:
+- **Is the Francis of the 1733 gift the Francis of the 1774 sale and 1787 Greensville will?** (Napoli says Francis's first wife was Margaret; check the 1787 will for children from a first marriage and for any naming of John or his children.)
+- **What was Francis's role in John's WB 4 p. 226 settlement** (creditor, purchaser at the estate sale, surety, or appraiser)? A purchaser or creditor is weak. A role such as receiving a legacy share or paying a family debt would be stronger.
+
+Napoli's own notes also flag: nothing links Joseph Jr. to Randolph's rumoured parents; Joseph Sr.'s relationship with William Whittington (the 1747 sale) "has not been researched". Her Hart citation for Joseph's will (ref 54) is secondary, so the original Surry Bk 9 p. 636 remains the target.
+
+**Priority for images (FamilySearch):** Brunswick WB 4 p. 226 (settlement), DB 1 p. 82 (1733 gift), DB 11 pt 2 p. 498 (1774 Carrell daughters' sale), Greensville WB 1 p. 112 (Francis, 1787), then Surry Bk 9 p. 636.
