@@ -125,4 +125,38 @@ No relationships changed. The 1635 and 1638 entries are the strongest new histor
 
 ### Next proof tests
 
-Obtain the original 1730 patent, 1747 sale and 1762 resale, transcribe bounds and compare the 1784 Francis deed; verify Joseph's identifying mark against his probate and any earlier deeds. Retrieve full 1733 gift, and trace John's inherited share in Joseph's will into a later sale. Distinguish the 1713 Surry, 1729 Surry, 1736 Isle of Wight, and 1772 Brunswick John records. The court and property evidence strengthens the Virginia family-cluster investigation; it does not establish the identity of the 1635 passenger's descendants, the Surrey baptism, or any Atlantic crossing. No further family links changed.
+Obtain the original 1730 patent, 1747 sale and 1762 resale, transcribe bounds and compare the 1784 Francis deed; verify Joseph's identifying mark against his probate and any earlier deeds. Retrieve full 1733 gift, and trace any lifetime conveyance to John or subsequent dealings with Joseph's other heirs (the abstract gives John only a nominal legacy). Distinguish the 1713 Surry, 1729 Surry, 1736 Isle of Wight, and 1772 Brunswick John records. The court and property evidence strengthens the Virginia family-cluster investigation; it does not establish the identity of the 1635 passenger's descendants, the Surrey baptism, or any Atlantic crossing. No further family links changed.
+
+## Joseph's inheritance and subsequent land transfers (2026-12-05, fourth pass)
+
+### Important correction to research strategy
+
+The [Davis probate abstract, printed p. 145](https://www.seekingmyroots.com/members/files/H011626.pdf#page=151) of Joseph Wren Sr.'s 23 December 1749 will (Surry Deeds and Wills Book 9 p. 636) specifies 50 acres on Robin's Branch to Thomas; one shilling each to Joseph, William, George, John and Francis, plus daughter Susannah Heath. It names Elizabeth Rawser (bed and furniture), granddaughter Susannah Rawser, daughter Mary Daniel, and son James as executor. Witnesses Samuel Peete, Lazarus Drake and John Hinds. The abstract does not give the probate date, although the 1915 biography gives 10 May 1750. Full will and estate accounts not yet inspected; PDF screenshot retrieval failed. **No land devise to John appears in this abstract.** The earlier proposed search for John's inherited share needs revision: search lifetime gifts, omitted/residuary provisions, later transactions with brothers, and receipts for the shilling. A token legacy does not itself demonstrate a lifetime gift or estrangement.
+
+### Tract ledger
+
+| Tract | Acquisition | Disposition identified | Unresolved |
+| --- | --- | --- | --- |
+| Hicks's Branch, 335 acres | 28 Sep 1730, patent book 14 p. 119, Joseph Renn of Prince George | 150 acres sold to William Whittington 1747; devised to Howell; sold to James Harrison 1762 (Brunswick DB 3 p. 374; DB 7 p. 53) | Remaining nominal 185 acres, assuming no survey changes; locate disposition in deeds or estate. Do not assume Robin's Branch is same watercourse. |
+| Robin's Branch, 50 acres | Joseph's prior acquisition unknown | Devised to Thomas 1749 will | Trace Thomas's later deeds, heirs and estate. |
+| Francis's 1733 gift | Joseph to son Francis, Brunswick DB 1 p. 82 (Napoli ref. 53) | Not yet traced | Original deed needed to establish acreage, bounds, Joseph's title and later chain. |
+| Totaro Creek, 600 acres | 19 Oct 1752 Thomas Allstine and wife Mary to James Renn of Surry, £60, Brunswick DB 5 p. 265 | 400 acres sold by James Wrenn to David Dunn, 27 June 1758 (DB 6 pp. 269–270), potentially part of same holding | Compare full boundaries/title clauses; 200-acre balance only if same tract confirmed. Purchase from Allstine is not inheritance from Joseph. |
+
+### New collateral links and exclusions
+
+- [Brunswick DB 5 p. 265 abstract](https://www.usgenwebsites.org/vagenweb/brunswick/deeds/db1-5.html) identifies James Renn of Surry as 1752 purchaser of the Totaro Creek tract; Thomas Renn named among witnesses (abstract also names James Renn as witness, potentially an error or same-name man; inspect original). Prior title from Henry Harrison.
+- [Brunswick DB 6 p. 269 abstract](https://www.usgenwebsites.org/vagenweb/brunswick/deeds/db6.html) and [Caudill research, with original page links](https://www.caudillreunion.org/the-records-vault/index-to-land-patents-grants-and-deeds/land-patents-grants-and-deeds/) identify James Wrenn/Renn selling 400 acres to David Dunn for £50 on 27 June 1758, with John Renn, John Whittington, and Silvanus Stokes as witnesses. [Original p. 269 image](https://www.caudillreunion.org/wp-content/uploads/2015/04/Brunswick-Bk6-p.269.png) inspected; deed starts near bottom and gives parties/date. Continuation p. 270 inaccessible; witness names verified only in abstracts. James as Joseph's executor/son and John as Randolph's father remain identity hypotheses. Compare signatures/marks and residence to John's 1761 Carrell deed. 
+- Brunswick DB 6 p. 697 (20 June 1761) shows John and Ann Wrenn selling 130 acres as executors of Thomas Carrell; DB 7 p. 26 (26 Oct 1761) identifies Richard Blanks reselling the former Carrell land to James Harrison, with Allen, Eaton and Davis neighbors ([abstract](https://www.usgenwebsites.org/vagenweb/brunswick/deeds/db7.html)). These 130 acres derive from Carrell, not from Joseph. Harrison also purchased the 150-acre former Renn tract in 1762; common purchaser is a collateral lead, not proof the parcels were adjacent or John inherited land.
+- Brunswick DB 6 p. 702 (11 April 1761), William Renn sold Benjamin Williams 100 acres at Otterdam Swamp near Savana and Rocky branches; earlier title not supplied in abstract. Inspect original to test whether this William is Joseph's son.
+- [Hancock research](https://geesnmore.wordpress.com/charles-gee-iii/hancock/) reports 1768 Thomas-to-John Wren deed in Surry adjoining Nicholas Hancock, Joseph and William Hargrave and James Clary. It also reports Thomas's 1775 will names a son John. This creates a strong competing explanation: the 1768 grantee could be Thomas's son rather than brother John (d. 1772). Do not claim the deed is Robin's Branch land without matching bounds. Locate original deed in Surry DB 8 (1760–1769), or combined records book 10/10a (boundary year 1768); [Library of Virginia microfilm](https://www.lva.virginia.gov/collections/ccmf/VA/VA267), reels 17 and 7. The 1775 will and later 1792 John Wren land purchase must be independently examined.
+- [John Wrenn 1772 will abstract](https://www.bmgen.com/document/pdf/Will_VA_Brunswick_Vol_2_Books_4-5_1761-1780.pdf#page=8), Brunswick WB 4 p. 106, names Thomas Wrenn among witnesses and directs remaining estate sold to discharge debts. No specific tract appears in abstract. Inspect full estate settlement WB 4 p. 226 for any property sale/buyer and Joseph-related heirs. 
+
+### Next highest-value original records
+
+1. Full Joseph will, Surry book 9 p. 636 and James's estate accounts or receipts. Identify any additional land language not captured in abstract.
+2. Search surname variants in Surry and Brunswick grantor/grantee indexes 1730–1750 and 1750–1772 for Joseph-to-John gift, remaining 185 acres, and Robin's Branch chain.
+3. Retrieve James's 1752 purchase and 1758 sale continuation and compare to 1761 John/Ann deed; seek other deeds naming relationship or residence.
+4. Retrieve Thomas's 1768 sale and 1775 will to separate his son John from his possible brother John.
+5. Retrieve Francis's 1733 gift original and John's 1772 estate. Land evidence is promising but Joseph → Randolph's father still unproven.
+
+No family relationships changed. Public research only; no paid access used.
