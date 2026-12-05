@@ -423,3 +423,46 @@ Sources: [5 October](https://www.virtualjamestown.org/indentures/search_indentur
 1. Retrieve original 04220 entry and full 1679 Virginia deposition; establish Pearson's identity, purchaser and voyage using 1661 records and paired cohort. Compare earliest Francis references and Quaker associates. This is now a higher-priority English migration lead than the later Isabella ship name.
 2. Obtain Surry Book 7 p. 111 and guardianship/distribution/land records, Joseph Book 9 p. 636 and Brunswick John 1772 settlement. The online Davis abstract still names only Mary; the 1915 biography's Joseph/Thomas assertion does not prove parentage. Searches returned derivative trees but no independent child list. Do not treat the 1661 immigrant as the user's ancestor until all intervening biological relationships are demonstrated.
 3. Search Francis's English origin only after extracting all available entry details, reconstructing Pearson's recruiting network, and testing identity. No English parish or parents established. No GEDCOM changes.
+
+## Resolution attempt: was Joseph Wren Sr.'s son John the Brunswick John d. 1772? (2026-12-05, fifth pass)
+
+### Result: no relationship resolved in this pass
+
+| Proposition | Status | Basis |
+| --- | --- | --- |
+| Randolph's father is the John Wrenn whose will was proved 23 Mar 1772 | Strongly supported (Napoli 2014; her PDF is CAPTCHA-gated and was not read) | Will abstract below is consistent with Napoli's family reconstruction. |
+| That John is the son John named in Joseph Wren Sr.'s will (Surry Bk 9 p. 636) | **Unresolved**, circumstantially suggestive | Association cluster only; no document found that names both Joseph and the Brunswick John. |
+| Joseph Sr. is a son of Richard Wrenn (will 1717) | **Unresolved** | Only the 1915 biography asserts it; Davis abstract names no children. |
+| Richard's wife Mary was a sister of John Ogburne | Supported (secondary) | Hancock research says John Ogburne's sister Mary married Richard Wren (d. 1717); consistent with the 1717 will naming "brother John Ogburne" as a brother-in-law. Original not inspected. |
+| Francis 1661 (Bristol) = Francis of 1679 Isle of Wight | Unresolved | Not touched this pass. |
+
+### Evidence retrieved
+
+- **John's will, Brunswick WB 4 p. 106** (8 Mar 1772, proved 23 Mar 1772), [abstract text read in full](https://www.bmgen.com/document/pdf/Will_VA_Brunswick_Vol_2_Books_4-5_1761-1780.pdf): wife Mary; "4 children by my first wife" share the woman Patt when son Robert reaches 21; Robert gets a gun; rest sold for debts. Executors Burrel Grigg (refused) and Frederick Whittington (qualified, security John Whittington). Witnesses Howell Whittington, Thomas (x) Wrenn, Charles (x) Davis. Grigg and Whittington are sons-in-law of Ann Carrell per Napoli, so the executors fit the Carrell family. The will names no parent, brother or land. **Thomas (x) Wrenn** as witness is the strongest kinship hint: Joseph Sr.'s son Thomas (d. 1775, Surry/Sussex) is the obvious candidate, but a younger Thomas (his son) cannot be excluded.
+- The WB 4 p. 226 settlement is not in the bmgen abstract set. Original still required.
+- **Thomas Wren's will (1775)**, via [Hancock research](https://geesnmore.wordpress.com/charles-gee-iii/hancock/) (secondary): Thomas, son of Joseph Sr., names sons Richard, John and Thomas. Hancock reports a 1768 Surry deed Thomas→John and a 1792 deed to "John Wren of Surry" (68 acres). **A John Wren alive in Surry in 1792 cannot be the Brunswick testator who died by 1772.** These records therefore belong to Thomas's son John, and are excluded as evidence for the 1772 John. This eliminates the first competing John and clears the 1768/1792 land trail as a false lead.
+- **Brunswick association cluster**, from [DB 1–5](https://www.usgenwebsites.org/vagenweb/brunswick/deeds/db1-5.html), [DB 7](https://www.usgenwebsites.org/vagenweb/brunswick/deeds/db7.html) and earlier passes: James Renn of Surry (Joseph's executor) buys 600 acres at Totero Creek 19 Oct 1752 with Thomas Renn as witness; James sells 400 acres 1758 with John Renn witness (DB 6 p. 269); Thomas Renn (x) witnesses a Nottoway River deed in 1761; John and Ann Wrenn are Carrell executors in 1761. The Brunswick John is thus part of the same Wrenn cluster as Joseph's sons James and Thomas. Same surname in one neighborhood is not proof of sibship.
+- The 1749/1751 "Joseph Wrean/Wrenn" Fort Christanna tract (DB 3 p. 552; DB 5) is a living Joseph after Sr.'s will date (23 Dec 1749, probate 10 May 1750 per biography) and is a younger Joseph.
+
+### Competing identities for Joseph's son John
+1. Brunswick John d. 1772: the target.
+2. John, son of Thomas (living 1768 to 1792, Surry/Sussex): different man, now excluded from the 1772 records.
+3. John Wrenn d. by 1736, husband of Prudence Davis, Isle of Wight (earlier pass): died too early, and his heirs are Thomas and others. Excluded as the 1772 testator.
+4. John Renn, witness 1758: may be the target or Thomas's son. Not resolved.
+
+### Retrieval attempts this pass
+| Source | Method | Outcome |
+| --- | --- | --- |
+| Napoli PDF (genlit.org getdoc.php id=228) | Direct request | CAPTCHA "Download Check". Not bypassed. |
+| Davis, *Wills and Administrations of Surry 1671–1750* (seekingmyroots.com members file) | Direct request | Members-only; nothing retrieved. |
+| Brunswick DB 1 p. 82 (1733 gift to Francis) | VAGenWeb DB 1–5 abstracts | Not abstracted there. |
+| *Southside Virginia* (archive.org) full text | Text search | Only a 1760 Thomas Wrenn marriage to Elizabeth Andrews (p. 247); nothing on Joseph or John. |
+| Web searches for Richard's five children and for Joseph→John proof | Search | Nothing beyond the 1915 biography and the existing abstracts. |
+
+### Continuation point (do not repeat the above)
+1. **Needs a person or login:** FamilySearch images (Surry Deeds & Wills Bk 7 p. 111, Bk 9 p. 636; Brunswick WB 4 pp. 106, 226; Orphans Bk 1 pp. 463–466, DB 1 p. 82; DB 11 pt 2 p. 498) via the [Surry catalog](https://www.familysearch.org/search/catalog/366316), or LVA microfilm. Napoli's PDF can be fetched by hand by solving the CAPTCHA; the specific question for it is what evidence she gives for John being Joseph's son (her refs 53–56).
+2. **Test to run on the images:** Joseph's 1749 will and James's executor accounts for any receipt signed by John (or a Brunswick John's heirs) for his shilling. The test is whether the payee is described as living in Brunswick.
+3. **Tests for Richard's children:** Surry Bk 7 p. 254 (Ogburne), Bk 7 p. 111 and later orders (guardianship or division naming Joseph or Thomas).
+4. Do not return to the 1768 and 1792 John Wren deeds as evidence for the 1772 John.
+
+No GEDCOM edits; original exports preserved.
