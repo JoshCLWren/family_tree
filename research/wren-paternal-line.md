@@ -487,3 +487,30 @@ The full article (AGR 10(1), PDF obtained by the repository owner after the jour
 Napoli's own notes also flag: nothing links Joseph Jr. to Randolph's rumoured parents; Joseph Sr.'s relationship with William Whittington (the 1747 sale) "has not been researched". Her Hart citation for Joseph's will (ref 54) is secondary, so the original Surry Bk 9 p. 636 remains the target.
 
 **Priority for images (FamilySearch):** Brunswick WB 4 p. 226 (settlement), DB 1 p. 82 (1733 gift), DB 11 pt 2 p. 498 (1774 Carrell daughters' sale), Greensville WB 1 p. 112 (Francis, 1787), then Surry Bk 9 p. 636.
+
+## Original images inspected via FamilySearch (2026-12-05, seventh pass)
+
+Images were viewed in a logged-in FamilySearch session driven by browser automation; no images are stored in the repository. Image numbers are those shown in the viewer for the image group.
+
+| Record | Image group / image | What the original shows |
+| --- | --- | --- |
+| **Brunswick WB 4 pt 1, pp. 106–107**, John Wrenn's will, 8 Mar 1772, proved 23 Mar 1772 | DGS 007644011 (FHL 30634), item 1, image 63 of 146; ark 3:1:3QSQ-G9PH-S8HR | Will opens "In the Name of God Amen I John Wrenn of the County of Brunswick". Matches the published abstract (4 children by first wife, slave Patt, son Robert, executors Grigg and Frederick Whittington; witnesses Howell Whittington, Thomas (his mark) Wrenn, Charles Davis (his mark)). The testator signs "John Wrenn" with a mark ("his mark"). Also confirmed that the court return follows, "Returned into Brunswick County Court the 23d day of March 1772". |
+| **Brunswick WB 4 pt 1, p. 226**, "Account Current of the Estate of John Wren(n)", 1772 | same group, image 123 of 146 | The debit side lists payments to, among others, William Walker, a James Amos (reading uncertain), John Wilkerson, **"To paid Francis Wrenn"**, John Lawrence (bond), **"To paid Joel Wrenn"**, William Colony, Richard Cornal (reading uncertain), the clerk of Brunswick, and Mr. Thomas Denton. Francis therefore appears as a **paid creditor** of John's estate, not as an heir, guardian or kinsman by description. Amounts are on the page margin and were not legible at the available resolution. A **Joel Wrenn**, not previously in this research, is also paid and needs identification. |
+| **Brunswick DB 11, 25 Sep 1774**, sale by the Carrell daughters, Napoli ref. 21 | DGS 007893744, item 2 (Deed Book 11, 1773–1775), image 571 of 588 | "Between Burwell Grigg & Mary his Wife and **Francis Ren and Anne his Wife** and Howell Whittington and Rebecca his Wife and Frederick Whittington and Elizabeth his Wife of the parish of St. Andrew … of the one part and John Robbs [reading of surname uncertain] … for … forty nine pounds". Confirms the four sons-in-law and that Francis's wife is "Anne". The deed does not say who Francis's father was. |
+
+**Restricted images (FamilySearch "Unable to Display Image Group"):** Brunswick Deed Book 1 (incl. the 1733 gift, DB 1 p. 82) is on DGS 007644009 (FHL 30632 item 3); Greensville Will Book 1 (1787) is on DGS 007645042 (FHL 31692). Neither can be viewed online. Request through a FamilySearch center or Library of Virginia / the Clerks of Brunswick and Greensville.
+
+### Francis's will (1787), transcription read in full
+[VAGenWeb transcription](https://www.usgenwebsites.org/vagenweb/brunswick/court/abstracts/W%20Surnames.html): wife Anny Wrenn has life estate, daughter Lurania Wrenn takes the remainder; executors Anny and Matthew Davis; witnesses Ingram Blanks, Burril Grigg and another. **No other child, no brother, no John.** The 1784 deed to Francis for 134 acres on Hicks's Branch (Greensville DB 1 p. 91) was from Frederick Grigg and wife Martha.
+
+### Effect on the Joseph → John question
+1. The "Francis on John's account settlement" support is real but weak. Francis is **paid** by the estate. A creditor relationship is consistent with brothers and with unrelated neighbours.
+2. **Identity test for Francis, not passed.** A Francis already receiving land from his father in 1733 (and listed as a tithable in 1734) was born in the 1710s or earlier, so he would be about 75 at death in 1787. His wife Ann Carrell Jr. was born about 1746, and their daughter Lurania married in 1790. A younger Francis (e.g. Francis Jr., a son or grandson of Joseph) is at least as likely to be the husband of Ann Jr. Napoli's "married second" is an inference, not a documented fact. Until the 1733 Francis and the 1774/1787 Francis are tied by a record, they must be kept as two possible people.
+3. **Status unchanged: Joseph Sr. → John is unresolved.** The three original-image checks (will, settlement, 1774 sale) add exactly one new fact for the hypothesis: Francis is a payee, and it opens one new lead: **Joel Wrenn**.
+
+### Next tests
+- Identify **Joel Wrenn** (Brunswick/Sussex 1760s–1770s: deeds, tithables, Napoli's Sussex records). Joseph's will names no Joel, so he is either a grandson/nephew or a different Wrenn family and could be the link or a counter-indication.
+- Read the amounts and the full list on p. 226 at higher resolution. Download the image (FamilySearch download button) for transcription.
+- Find the Greensville marriage bond for Lurania Wrenn and John Vines (1790; Vogt & Kethley), which may state parental consent and age.
+- Brunswick/Surry tithable lists 1750–1772 to separate Francis (senior) from a younger Francis.
+- Request Brunswick Deed Book 1 p. 82 and Greensville Will Book 1 p. 112 images from a FamilySearch center.
